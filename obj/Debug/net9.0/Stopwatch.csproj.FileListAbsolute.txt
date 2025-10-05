@@ -1,0 +1,14 @@
+C:\devbalta\Stopwatch\obj\Debug\net9.0\Stopwatch.GeneratedMSBuildEditorConfig.editorconfig
+C:\devbalta\Stopwatch\obj\Debug\net9.0\Stopwatch.AssemblyInfoInputs.cache
+C:\devbalta\Stopwatch\obj\Debug\net9.0\Stopwatch.AssemblyInfo.cs
+C:\devbalta\Stopwatch\obj\Debug\net9.0\Stopwatch.csproj.CoreCompileInputs.cache
+C:\devbalta\Stopwatch\bin\Debug\net9.0\Stopwatch.exe
+C:\devbalta\Stopwatch\bin\Debug\net9.0\Stopwatch.deps.json
+C:\devbalta\Stopwatch\bin\Debug\net9.0\Stopwatch.runtimeconfig.json
+C:\devbalta\Stopwatch\bin\Debug\net9.0\Stopwatch.dll
+C:\devbalta\Stopwatch\bin\Debug\net9.0\Stopwatch.pdb
+C:\devbalta\Stopwatch\obj\Debug\net9.0\Stopwatch.dll
+C:\devbalta\Stopwatch\obj\Debug\net9.0\refint\Stopwatch.dll
+C:\devbalta\Stopwatch\obj\Debug\net9.0\Stopwatch.pdb
+C:\devbalta\Stopwatch\obj\Debug\net9.0\Stopwatch.genruntimeconfig.cache
+C:\devbalta\Stopwatch\obj\Debug\net9.0\ref\Stopwatch.dll
